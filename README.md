@@ -1,4 +1,4 @@
-# Vercel (vercel)
+# Vercel
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,184 +66,247 @@
 
 Vercel is a cloud platform that helps developers build, deploy, and scale modern web applications quickly and efficiently. It provides an optimized hosting environment for frontend frameworks like Next.js (which it created), as well as other React, Vue, Angular, and static site projects. Vercel automates workflows for continuous deployment, edge caching, and serverless functions, so developers can push code changes and see them live almost instantly.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/vercel/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/vercel/refs/heads/main/apis.yml)
+**Areas:** AI Gateway · Gateways · Observability · Webhook · Serverless · Hosting · Deployment
 
-## Scope
+## Vercel on APIs.io
 
-- **Position:** Consuming
-- **Access:** 3rd-Party
+Everything profiled for Vercel is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vercel/](https://apis.io/providers/vercel/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (6)
 
-- AI Gateways
-- Gateways
-- Observability
-- Webhooks
+- [Vercel](https://apis.io/apis/vercel/vercel/) — Vercel is a developer cloud to build and deploy web applications.
+- [Vercel Webhooks](https://apis.io/apis/vercel/vercel-webhooks/) — Vercel Webhooks deliver platform events to a subscriber-configured HTTPS endpoint via HTTP POST with a JSON body. Subscriptions are created as Account…
+- [Vercel Chats API](https://apis.io/apis/vercel/vercel-chats-api/) — AI-powered app generation via chat sessions
+- [Vercel Embeddings API](https://apis.io/apis/vercel/vercel-embeddings-api/) — Text embeddings
+- [Vercel Models API](https://apis.io/apis/vercel/vercel-models-api/) — List available AI models
+- [Vercel Chat Completions API](https://apis.io/apis/vercel/vercel-chat-completions-api/) — Chat completions (OpenAI-compatible)
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-02-08
-- **Modified:** 2026-05-30
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Arazzo workflows (11)
 
-### Vercel
+Multi-step workflows that chain operations into a business task.
 
-Vercel is a developer cloud to build and deploy web applications.
+- [Vercel AI Gateway Chat Completion With Provider Fallback](https://apis.io/arazzos/vercel/vercel-chat-completion-with-fallback-workflow/)
+- [Vercel AI Gateway Cost-Routed Two-Turn Conversation](https://apis.io/arazzos/vercel/vercel-cost-routed-conversation-workflow/)
+- [Vercel AI Gateway Discover Model Then Complete](https://apis.io/arazzos/vercel/vercel-discover-model-then-complete-workflow/)
+- [Vercel AI Gateway Discover Model Then Embed](https://apis.io/arazzos/vercel/vercel-discover-model-then-embed-workflow/)
+- [Vercel AI Gateway Embed Then Summarize](https://apis.io/arazzos/vercel/vercel-embed-then-summarize-workflow/)
+- [Vercel Generate App Then Explain Code](https://apis.io/arazzos/vercel/vercel-generate-app-then-explain-code-workflow/)
+- [Vercel v0 Generate App Then Poll For Files](https://apis.io/arazzos/vercel/vercel-generate-app-then-poll-workflow/)
+- [Vercel v0 Generate Then Refine App](https://apis.io/arazzos/vercel/vercel-generate-then-refine-app-workflow/)
+- [Vercel v0 Iterative App Build](https://apis.io/arazzos/vercel/vercel-iterative-app-build-workflow/)
+- [Vercel Draft Spec With Gateway Then Build App](https://apis.io/arazzos/vercel/vercel-prompt-with-gateway-then-build-app-workflow/)
+- [Vercel v0 Resume And Refine Chat](https://apis.io/arazzos/vercel/vercel-resume-and-refine-chat-workflow/)
 
-- **Human URL:** [ https://vercel.com/docs]( https://vercel.com/docs)
+#### AsyncAPI (1)
 
-#### Properties
+Event-driven and webhook contracts.
 
-- [Documentation]( https://vercel.com/docs)
-- [Postman Collection](collections/vercel-ai-gateway.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-ai-gateway.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/vercel-v0-platform.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-v0-platform.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Vercel Webhooks](https://apis.io/asyncapis/vercel/vercel-webhooks-asyncapi/)
 
-### Vercel REST API
+#### Event channels (56)
 
-The Vercel REST API provides programmatic access to the Vercel platform. All endpoints live under https://api.vercel.com and follow REST architecture over SSL. The API covers deployments, domains, projects, teams, DNS, certificates, edge config, environment variables, access groups, billing, security, webhooks, and more. Authentication uses Bearer tokens via the Authorization header.
+Individual events and webhooks the provider emits.
 
-- **Human URL:** [https://vercel.com/docs/rest-api/reference](https://vercel.com/docs/rest-api/reference)
+- [alerts.triggered](https://apis.io/channels/vercel/alerts-triggered/)
+- [deployment.canceled](https://apis.io/channels/vercel/deployment-canceled/)
+- [deployment.check-rerequested](https://apis.io/channels/vercel/deployment-check-rerequested/)
+- [deployment.cleanup](https://apis.io/channels/vercel/deployment-cleanup/)
+- [deployment.created](https://apis.io/channels/vercel/deployment-created/)
+- [deployment.error](https://apis.io/channels/vercel/deployment-error/)
+- [deployment.integration.action.cancel](https://apis.io/channels/vercel/deployment-integration-action-cancel/)
+- [deployment.integration.action.cleanup](https://apis.io/channels/vercel/deployment-integration-action-cleanup/)
+- [deployment.integration.action.start](https://apis.io/channels/vercel/deployment-integration-action-start/)
+- [deployment.promoted](https://apis.io/channels/vercel/deployment-promoted/)
+- [deployment.ready](https://apis.io/channels/vercel/deployment-ready/)
+- [deployment.rollback](https://apis.io/channels/vercel/deployment-rollback/)
+- [deployment.succeeded](https://apis.io/channels/vercel/deployment-succeeded/)
+- [domain.auto-renew-changed](https://apis.io/channels/vercel/domain-auto-renew-changed/)
+- [domain.certificate-add](https://apis.io/channels/vercel/domain-certificate-add/)
+- [domain.certificate-add-failed](https://apis.io/channels/vercel/domain-certificate-add-failed/)
+- [domain.certificate-deleted](https://apis.io/channels/vercel/domain-certificate-deleted/)
+- [domain.certificate-renew](https://apis.io/channels/vercel/domain-certificate-renew/)
+- [domain.certificate-renew-failed](https://apis.io/channels/vercel/domain-certificate-renew-failed/)
+- [domain.created](https://apis.io/channels/vercel/domain-created/)
+- [domain.dns-records-changed](https://apis.io/channels/vercel/domain-dns-records-changed/)
+- [domain.renewal](https://apis.io/channels/vercel/domain-renewal/)
+- [domain.renewal-failed](https://apis.io/channels/vercel/domain-renewal-failed/)
+- [domain.transfer-in-completed](https://apis.io/channels/vercel/domain-transfer-in-completed/)
+- [domain.transfer-in-failed](https://apis.io/channels/vercel/domain-transfer-in-failed/)
+- …and 31 more published on APIs.io
 
-#### Tags
+#### GraphQL (1)
 
-- Access Groups
-- Billing
-- Certificates
-- Deployments
-- DNS
-- Domains
-- Edge Config
-- Environment Variables
-- Projects
-- Teams
-- Webhooks
+GraphQL schemas.
 
-#### Properties
+- [Moved to /providers/vercel/](https://apis.io/graphqls/vercel/vercel-graphql/)
 
-- [Documentation](https://vercel.com/docs/rest-api/reference)
-- [OpenAPI](https://openapi.vercel.sh/) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Rate Limits](https://vercel.com/docs/rest-api/reference#rate-limits)
-- [Pagination](https://vercel.com/docs/rest-api/reference#pagination)
-- [Versioning](https://vercel.com/docs/rest-api/reference#versioning)
-- [Postman Collection](collections/vercel-ai-gateway.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-ai-gateway.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/vercel-v0-platform.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-v0-platform.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### MCP servers (2)
 
-### Vercel AI Gateway API
+Model Context Protocol servers that expose the API to agents.
 
-The Vercel AI Gateway provides a unified API to access hundreds of AI models from multiple providers through a single endpoint at https://ai-gateway.vercel.sh/v1. It offers one key for hundreds of models, spend monitoring, automatic retries and fallbacks, embeddings support, and zero markup on token pricing. Compatible with the AI SDK, OpenAI SDK, and Anthropic SDK.
+- [MCP Server](https://apis.io/servers/vercel/mcp-server/)
+- [vercel](https://apis.io/servers/vercel/vercel/)
 
-- **Human URL:** [https://vercel.com/docs/ai-gateway](https://vercel.com/docs/ai-gateway)
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- AI
-- AI Gateway
-- LLM
-- Machine Learning
-- Models
+- [Vercel Agentic Access](https://apis.io/agentic-access/vercel/vercel-agentic-access/)
 
-#### Properties
+#### JSON Schema (1)
 
-- [Documentation](https://vercel.com/docs/ai-gateway)
-- [Getting Started](https://vercel.com/docs/ai-gateway/getting-started)
-- [Documentation](https://vercel.com/docs/ai-gateway/models-and-providers)
-- [Documentation](https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-compat)
-- [Usage Billing](https://vercel.com/docs/ai-gateway/usage)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/vercel/refs/heads/main/openapi/vercel-ai-gateway-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/vercel-ai-gateway.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-ai-gateway.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/vercel-v0-platform.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-v0-platform.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The data models the API reads and writes.
 
-### Vercel Webhooks
+- [Vercel AI Gateway Chat Completion Request](https://apis.io/schemas/vercel/vercel-chat-completion/)
 
-Vercel Webhooks deliver platform events to a subscriber-configured HTTPS endpoint via HTTP POST with a JSON body. Subscriptions are created as Account Webhooks (Team Settings) or through Vercel Integrations and can opt in to deployment, project, project domain, project environment variable, project rolling release, domain, feature flag, integration configuration, integration resource, marketplace invoice, marketplace member, and observability alert events. Every delivery shares a common envelope (id, type, createdAt, region, payload) and is signed with HMAC-SHA1 using the webhook secret, sent in the x-vercel-signature header.
+#### JSON Structure (1)
 
-- **Human URL:** [https://vercel.com/docs/webhooks](https://vercel.com/docs/webhooks)
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Vercel Chat Completion Structure](https://apis.io/json-structure/vercel/vercel-chat-completion-structure/)
 
-- Webhooks
-- Deployments
-- Projects
-- Domains
-- Integrations
-- Marketplace
-- Events
+#### JSON-LD (1)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://vercel.com/docs/webhooks)
-- [API Reference](https://vercel.com/docs/webhooks/webhooks-api)
-- [Security](https://vercel.com/docs/headers/request-headers#x-vercel-signature)
-- [AsyncAPI](https://raw.githubusercontent.com/api-evangelist/vercel/refs/heads/main/asyncapi/vercel-webhooks-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/vercel-ai-gateway.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-ai-gateway.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/vercel-v0-platform.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-v0-platform.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Vercel Context](https://apis.io/jsonld/vercel/vercel-context/)
 
-### V0 Platform API
+#### Vocabulary (1)
 
-The v0 Platform API provides programmatic access to v0's AI-powered app generation pipeline. It is a REST interface that wraps v0's full code generation lifecycle from prompt to project to code files to deployment. Capabilities include generating full-stack web apps from natural language prompts, structured parsing of generated code, automatic error fixing, and linking with rendered previews. A TypeScript SDK is available.
+The provider's domain terms, defined.
 
-- **Human URL:** [https://v0.dev/docs](https://v0.dev/docs)
+- [Vercel Vocabulary](https://apis.io/vocabularies/vercel/vercel-vocabulary/)
 
-#### Tags
+#### Examples (3)
 
-- AI
-- App Builder
-- Code Generation
+Example requests and responses.
 
-#### Properties
+- [Vercel Ai Gateway Chat Completion Example](https://apis.io/examples/vercel/vercel-ai-gateway-chat-completion-example/)
+- [Vercel Ai Gateway List Models Example](https://apis.io/examples/vercel/vercel-ai-gateway-list-models-example/)
+- [Vercel V0 Create Chat Example](https://apis.io/examples/vercel/vercel-v0-create-chat-example/)
 
-- [Documentation](https://v0.dev/docs)
-- [GitHub Organization](https://github.com/vercel/v0-sdk)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/vercel/refs/heads/main/openapi/vercel-v0-platform-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/vercel-ai-gateway.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-ai-gateway.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/vercel-v0-platform.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/vercel-v0-platform.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (10)
 
-## Common Properties
+Postman and Open Collection request collections.
 
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [LinkedIn](https://www.linkedin.com/company/vercel)
-- [Integrations](https://vercel.com/marketplace)
-- [Guide](https://vercel.com/guides)
-- [Blog](https://vercel.com/blog)
-- [Press Releases](https://vercel.com/press)
-- [Changelog](https://vercel.com/changelog)
+- [Vercel AI Gateway API](https://apis.io/collections/vercel/open-vercel-ai-gateway/)
+- [Vercel AI Gateway Chat API](https://apis.io/collections/vercel/open-vercel-chat-api/)
+- [Vercel AI Gateway Chat Chats API](https://apis.io/collections/vercel/open-vercel-chats-api/)
+- [Vercel AI Gateway Chat Embeddings API](https://apis.io/collections/vercel/open-vercel-embeddings-api/)
+- [Vercel AI Gateway Chat Models API](https://apis.io/collections/vercel/open-vercel-models-api/)
+- [Vercel v0 Platform API](https://apis.io/collections/vercel/open-vercel-v0-platform/)
+- [Vercel AI Gateway Chat API](https://apis.io/collections/vercel/postman-vercel-chat-api/)
+- [Vercel AI Gateway Chat Chats API](https://apis.io/collections/vercel/postman-vercel-chats-api/)
+- [Vercel AI Gateway Chat Embeddings API](https://apis.io/collections/vercel/postman-vercel-embeddings-api/)
+- [Vercel AI Gateway Chat Models API](https://apis.io/collections/vercel/postman-vercel-models-api/)
+
+#### Governance rules (3)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vercel — asyncapi rules](https://apis.io/rules/vercel/vercel-asyncapi-spectral-rules/)
+- [Vercel — jsonschema rules](https://apis.io/rules/vercel/vercel-jsonschema-spectral-rules/)
+- [Vercel API Rules](https://apis.io/rules/vercel/vercel-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vercel Authentication](https://apis.io/security/vercel/vercel-authentication/)
+- [Vercel Domain Security](https://apis.io/security/vercel/vercel-domain-security/)
+- [Vercel Trust Center](https://apis.io/security/vercel/vercel-trust-center/)
+- [Vercel Vulnerability Disclosure](https://apis.io/security/vercel/vercel-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Vercel Plans Pricing](https://apis.io/plans/vercel/vercel-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Vercel Rate Limits](https://apis.io/rate-limits/vercel/vercel-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Vercel Finops](https://apis.io/finops/vercel/vercel-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.vercel.com/)
 - [Documentation](https://vercel.com/docs)
-- [Rate Limits](https://vercel.com/docs/rest-api/reference#rate-limits)
-- [Versioning](https://vercel.com/docs/rest-api/reference#versioning)
-- [Pagination](https://vercel.com/docs/rest-api/reference#pagination)
-- [Support](https://vercel.com/help)
+- [API reference](https://vercel.com/docs/rest-api/reference)
 - [Pricing](https://vercel.com/pricing)
-- [Templates](https://vercel.com/templates)
-- [Login](https://vercel.com/login)
-- [Sign Up](https://vercel.com/signup)
-- [GitHub Organization](https://github.com/vercel/vercel)
-- [Forum](https://community.vercel.com/)
-- [Status Page](https://www.vercel-status.com)
-- [Terms of Service](https://vercel.com/legal/terms)
-- [Privacy Policy](https://vercel.com/legal/privacy-policy)
+- [Support](https://vercel.com/help)
+- [Changelog](https://vercel.com/changelog)
+- [Blog](https://vercel.com/blog)
 - [Security](https://security.vercel.com)
-- [C L I](https://vercel.com/docs/cli)
-- [SDK](https://vercel.com/docs/ai-sdk)
-- [Security](https://vercel.com/docs/vercel-firewall)
-- [Documentation](https://vercel.com/docs/vercel-firewall/firewall-api)
-- [OpenAPI](https://openapi.vercel.sh/) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Security](https://vercel.com/security)
-- [API Reference](https://vercel.com/docs/rest-api/reference)
-- [Features](undefined)
-- [M C P Server](https://github.com/vercel/next-devtools-mcp)
+- [Terms of service](https://vercel.com/legal/terms)
+- [Privacy policy](https://vercel.com/legal/privacy-policy)
+- [GitHub](https://github.com/vercel/vercel)
+- [Status](https://www.vercel-status.com)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 57.5** — strong · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 61.7 |
+| Contract quality | 63.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 52.6 |
+| Developer ergonomics | 63.1 |
+| Access clarity | 60.5 |
+
+**Agent readiness 45.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vercel/](https://apis.io/providers/vercel/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vercel: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vercel/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
