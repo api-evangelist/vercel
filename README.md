@@ -72,13 +72,14 @@ Vercel is a cloud platform that helps developers build, deploy, and scale modern
 
 Everything profiled for Vercel is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vercel/](https://apis.io/providers/vercel/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
 - [Vercel](https://apis.io/apis/vercel/vercel/) — Vercel is a developer cloud to build and deploy web applications.
 - [Vercel Webhooks](https://apis.io/apis/vercel/vercel-webhooks/) — Vercel Webhooks deliver platform events to a subscriber-configured HTTPS endpoint via HTTP POST with a JSON body. Subscriptions are created as Account…
 - [Vercel Chats API](https://apis.io/apis/vercel/vercel-chats-api/) — AI-powered app generation via chat sessions
 - [Vercel Embeddings API](https://apis.io/apis/vercel/vercel-embeddings-api/) — Text embeddings
 - [Vercel Models API](https://apis.io/apis/vercel/vercel-models-api/) — List available AI models
+- [Vercel Perimeters API](https://apis.io/apis/vercel/vercel-perimeters-api/) — The perimeters API from Vercel, for perimeters.
 - [Vercel Chat Completions API](https://apis.io/apis/vercel/vercel-chat-completions-api/) — Chat completions (OpenAI-compatible)
 
 ### Published properties
@@ -101,10 +102,11 @@ Multi-step workflows that chain operations into a business task.
 - [Vercel Draft Spec With Gateway Then Build App](https://apis.io/arazzos/vercel/vercel-prompt-with-gateway-then-build-app-workflow/)
 - [Vercel v0 Resume And Refine Chat](https://apis.io/arazzos/vercel/vercel-resume-and-refine-chat-workflow/)
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Vercel Webhooks](https://apis.io/asyncapis/vercel/vercel-webhooks/)
 - [Vercel Webhooks](https://apis.io/asyncapis/vercel/vercel-webhooks-asyncapi/)
 
 #### Event channels (56)
@@ -138,12 +140,6 @@ Individual events and webhooks the provider emits.
 - [domain.transfer-in-failed](https://apis.io/channels/vercel/domain-transfer-in-failed/)
 - …and 31 more published on APIs.io
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/vercel/](https://apis.io/graphqls/vercel/vercel-graphql/)
-
 #### MCP servers (2)
 
 Model Context Protocol servers that expose the API to agents.
@@ -157,11 +153,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Vercel Agentic Access](https://apis.io/agentic-access/vercel/vercel-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [Vercel AI Gateway Chat Completion Request](https://apis.io/schemas/vercel/vercel-chat-completion/)
+- [ChatCompletionRequest](https://apis.io/schemas/vercel/vercel-chat-completion-request/)
+- [ChatCompletionResponse](https://apis.io/schemas/vercel/vercel-chat-completion-response/)
+- [ChatResponse](https://apis.io/schemas/vercel/vercel-chat-response/)
+- [ContinueChatRequest](https://apis.io/schemas/vercel/vercel-continue-chat-request/)
+- [CreateChatRequest](https://apis.io/schemas/vercel/vercel-create-chat-request/)
+- [EmbeddingRequest](https://apis.io/schemas/vercel/vercel-embedding-request/)
+- [EmbeddingResponse](https://apis.io/schemas/vercel/vercel-embedding-response/)
+- [ModelsResponse](https://apis.io/schemas/vercel/vercel-models-response/)
 
 #### JSON Structure (1)
 
@@ -204,6 +208,16 @@ Postman and Open Collection request collections.
 - [Vercel AI Gateway Chat Embeddings API](https://apis.io/collections/vercel/postman-vercel-embeddings-api/)
 - [Vercel AI Gateway Chat Models API](https://apis.io/collections/vercel/postman-vercel-models-api/)
 
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Vercel Chat Completions Api Phrasing Overlay](https://apis.io/overlays/vercel/vercel-chat-completions-api-phrasing-overlay/)
+- [Vercel Chats Api Phrasing Overlay](https://apis.io/overlays/vercel/vercel-chats-api-phrasing-overlay/)
+- [Vercel Embeddings Api Phrasing Overlay](https://apis.io/overlays/vercel/vercel-embeddings-api-phrasing-overlay/)
+- [Vercel Models Api Certification Overlay](https://apis.io/overlays/vercel/vercel-models-api-certification-overlay/)
+- [Vercel Models Api Phrasing Overlay](https://apis.io/overlays/vercel/vercel-models-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -221,11 +235,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Vercel Trust Center](https://apis.io/security/vercel/vercel-trust-center/)
 - [Vercel Vulnerability Disclosure](https://apis.io/security/vercel/vercel-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Vercel Plans Pricing](https://apis.io/plans/vercel/vercel-plans-pricing/)
+- [Vercel Price Estimates](https://apis.io/plans/vercel/vercel-price-estimates/)
 
 #### Rate limits (1)
 
@@ -245,12 +260,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.vercel.com/)
 - [Documentation](https://vercel.com/docs)
+- [Getting started](https://vercel.com/docs/getting-started-with-vercel.md?from=llms-txt)
 - [API reference](https://vercel.com/docs/rest-api/reference)
 - [Pricing](https://vercel.com/pricing)
 - [Support](https://vercel.com/help)
 - [Changelog](https://vercel.com/changelog)
 - [Blog](https://vercel.com/blog)
 - [Security](https://security.vercel.com)
+- [Compliance](https://security.vercel.com/)
 - [Terms of service](https://vercel.com/legal/terms)
 - [Privacy policy](https://vercel.com/legal/privacy-policy)
 - [GitHub](https://github.com/vercel/vercel)
@@ -258,18 +275,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 57.5** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 63.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 61.7 |
-| Contract quality | 63.1 |
+| Discoverability | 68.3 |
+| Contract quality | 66.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 52.6 |
+| Operational transparency | 50.0 |
 | Developer ergonomics | 63.1 |
-| Access clarity | 60.5 |
+| Access clarity | 87.2 |
 
-**Agent readiness 45.2** — agent-ready (gated down from agent-native)
+**Agent readiness 55.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -279,10 +296,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -294,6 +311,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
