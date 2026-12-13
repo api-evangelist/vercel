@@ -153,7 +153,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Vercel Agentic Access](https://apis.io/agentic-access/vercel/vercel-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
@@ -166,6 +166,7 @@ The data models the API reads and writes.
 - [EmbeddingRequest](https://apis.io/schemas/vercel/vercel-embedding-request/)
 - [EmbeddingResponse](https://apis.io/schemas/vercel/vercel-embedding-response/)
 - [ModelsResponse](https://apis.io/schemas/vercel/vercel-models-response/)
+- [Perimeter](https://apis.io/schemas/vercel/vercel-perimeter/)
 
 #### JSON Structure (1)
 
@@ -208,10 +209,11 @@ Postman and Open Collection request collections.
 - [Vercel AI Gateway Chat Embeddings API](https://apis.io/collections/vercel/postman-vercel-embeddings-api/)
 - [Vercel AI Gateway Chat Models API](https://apis.io/collections/vercel/postman-vercel-models-api/)
 
-#### Overlays (5)
+#### Overlays (6)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Vercel Chat Completions Api Overlay](https://apis.io/overlays/vercel/vercel-chat-completions-api-overlay/)
 - [Vercel Chat Completions Api Phrasing Overlay](https://apis.io/overlays/vercel/vercel-chat-completions-api-phrasing-overlay/)
 - [Vercel Chats Api Phrasing Overlay](https://apis.io/overlays/vercel/vercel-chats-api-phrasing-overlay/)
 - [Vercel Embeddings Api Phrasing Overlay](https://apis.io/overlays/vercel/vercel-embeddings-api-phrasing-overlay/)
